@@ -1,0 +1,49 @@
+/* *{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: rgb(212, 209, 204);
+}
+
+.content{
+    background-color: rgba(0, 0, 255, 0.692);
+    color: white;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 5px;
+}
+
+.logo{
+    margin: 20px;
+    padding: auto;
+}
+
+.logo h3{
+    color: rgba(193, 34, 34, 0.758);
+    
+}
+
+.logo p{
+    font-style: italic;
+    color: rgb(63, 92, 5);
+    padding: 0;
+    margin-left: 50px;
+    font-size: 9px;
+    font-weight: 800;
+}
+
+.logo img{
+    padding: 0;
+    margin: 0;
+    background-size: cover;
+    background-position: center center;
+    width: 500px;
+    height: 500px;
+    opacity: 1;
+    visibility: inherit;
+    z-index: 20;
+} */
+
